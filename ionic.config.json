@@ -1,0 +1,7 @@
+{
+  "name": "refeicoes",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
